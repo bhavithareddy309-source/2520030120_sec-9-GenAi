@@ -1,0 +1,34 @@
+# WEEK 6 – GENERATIVE AI PROGRAMMING PRACTICAL
+
+## Experiment: First LLM Baseline Evaluation
+
+**Model:** Llama 3.2  
+**Release Version:** v0.1
+
+### Objective
+To evaluate the Llama 3.2 language model using a golden question set containing 30 questions and measure its keyword coverage.
+
+### Implementation
+- Created a golden question set with 30 questions.
+- Connected the Python program to Ollama.
+- Generated answers using Llama 3.2.
+- Compared generated answers with expected keywords.
+- Calculated keyword coverage scores.
+- Exported evaluation results into a CSV file.
+
+### Evaluation Results
+
+- Total Questions: 30
+- Successful Responses: 30
+- Passed Questions: 12
+- Questions for Review: 18
+- Failed Requests: 0
+- Average Keyword Coverage: 49.17%
+
+### Output File
+baseline_results.csv
+
+### Conclusion
+The first baseline evaluation of Llama 3.2 was completed successfully. All 30 questions received responses, and the evaluation results were saved in CSV format.
+
+**Release v0.1 created successfully.**
